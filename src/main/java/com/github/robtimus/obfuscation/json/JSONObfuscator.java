@@ -272,7 +272,7 @@ public final class JSONObfuscator extends Obfuscator {
         private final StringBuilder propertyPathsRepresentation;
 
         private CaseSensitivity defaultCaseSensitivity;
-        private Set<ValueType> defaultValueTypes;
+        private final Set<ValueType> defaultValueTypes;
 
         private boolean prettyPrint;
         private boolean produceValidJSON;
