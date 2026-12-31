@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"com.github.robtimus.obfuscation.json","l":"com.github.robtimus.obfuscation.json"}];updateSearchResults();
