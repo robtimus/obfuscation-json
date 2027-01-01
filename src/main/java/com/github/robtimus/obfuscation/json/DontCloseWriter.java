@@ -22,7 +22,7 @@ import java.io.Writer;
 
 final class DontCloseWriter extends Writer {
 
-    private Writer output;
+    private final Writer output;
 
     DontCloseWriter(Writer output) {
         this.output = output;

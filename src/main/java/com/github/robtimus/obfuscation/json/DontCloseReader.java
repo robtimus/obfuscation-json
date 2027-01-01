@@ -23,7 +23,7 @@ import java.nio.CharBuffer;
 
 final class DontCloseReader extends Reader {
 
-    private Reader input;
+    private final Reader input;
 
     DontCloseReader(Reader input) {
         this.input = input;
